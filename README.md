@@ -5,16 +5,15 @@ A collection of Claude Skills for deploying and managing llm-d on Red Hat OpenSh
 ## Skills Included
 
 ### 1. llm-d Field Guide (`/llm-d`)
-Expert guidance on deploying LLM-D (KServe LLMInferenceService) on OpenShift.
+Customer guidance on deploying llm-d on OpenShift.
 
 **Triggers:** `/llm-d`, `/llm-d-deploy`, `/kserve`
 
 **Capabilities:**
 - Dependencies and prerequisites setup
-- LLMInferenceService configuration
-- API interaction and authentication
+- InferenceService configuration
+- Scheduler configuration
 - Prefill/Decode disaggregation
-- EndpointPicker and scheduler configuration
 
 ### 2. Performance Diagnosis (`/llm-perf`)
 Diagnose and troubleshoot llm-d inference performance issues with vLLM deployments.

@@ -1,0 +1,13 @@
+{
+  "name": "llm-d-field-guide",
+  "version": "1.0.0",
+  "description": "Expert guidance on deploying LLM-D (KServe LLMInferenceService) on Red Hat OpenShift AI",
+  "triggers": [
+    "/llm-d",
+    "/llm-d-deploy",
+    "/kserve"
+  ],
+  "instructions": "skill.md",
+  "author": "NA AI Services Team",
+  "tags": ["llm-d", "kserve", "openshift", "rhoai", "inference", "deployment"]
+}

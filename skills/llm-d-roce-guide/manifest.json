@@ -1,0 +1,13 @@
+{
+  "name": "llm-d-roce-guide",
+  "version": "1.0.0",
+  "description": "Configure RoCE (RDMA over Converged Ethernet) on OpenShift for high-performance LLM deployments",
+  "triggers": [
+    "/roce",
+    "/rdma",
+    "/llm-d-network"
+  ],
+  "instructions": "skill.md",
+  "author": "PSAP Team (David Whyte-Gray, Boaz Ben Shabat)",
+  "tags": ["roce", "rdma", "networking", "openshift", "gpu", "infiniband", "llm-d"]
+}

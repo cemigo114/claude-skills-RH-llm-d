@@ -1,0 +1,13 @@
+{
+  "name": "llm-d-performance-diagnosis",
+  "version": "1.0.0",
+  "description": "Diagnose and troubleshoot LLM inference performance issues with vLLM deployments",
+  "triggers": [
+    "/llm-perf",
+    "/vllm-diagnose",
+    "/inference-perf"
+  ],
+  "instructions": "skill.md",
+  "author": "PSAP Team",
+  "tags": ["vllm", "performance", "diagnosis", "troubleshooting", "inference", "latency"]
+}

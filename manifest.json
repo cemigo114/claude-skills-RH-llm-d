@@ -1,0 +1,26 @@
+{
+  "name": "llm-d-skills",
+  "version": "1.0.0",
+  "description": "Claude Skills for LLM-D deployment, performance diagnosis, and RoCE networking on Red Hat OpenShift AI",
+  "skills": [
+    {
+      "path": "skills/llm-d-field-guide",
+      "name": "llm-d-field-guide",
+      "description": "Expert guidance on deploying LLM-D (KServe LLMInferenceService)"
+    },
+    {
+      "path": "skills/llm-d-performance-diagnosis",
+      "name": "llm-d-performance-diagnosis",
+      "description": "Diagnose and troubleshoot LLM inference performance issues"
+    },
+    {
+      "path": "skills/llm-d-roce-guide",
+      "name": "llm-d-roce-guide",
+      "description": "Configure RoCE networking for high-performance LLM deployments"
+    }
+  ],
+  "author": "NA AI Services Team / PSAP Team",
+  "repository": "https://github.com/your-org/llm-d-skills",
+  "license": "Apache-2.0",
+  "tags": ["llm-d", "kserve", "openshift", "rhoai", "vllm", "inference", "roce", "rdma"]
+}

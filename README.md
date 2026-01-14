@@ -1,11 +1,11 @@
-# LLM-D Skills for Claude
+# llm-d Skills for Claude
 
-A collection of Claude Skills for deploying and managing LLM-D (Large Language Model Distributed inference) on Red Hat OpenShift AI.
+A collection of Claude Skills for deploying and managing llm-d on Red Hat OpenShift.
 
 ## Skills Included
 
-### 1. LLM-D Field Guide (`/llm-d`)
-Expert guidance on deploying LLM-D (KServe LLMInferenceService) on OpenShift AI.
+### 1. llm-d Field Guide (`/llm-d`)
+Expert guidance on deploying LLM-D (KServe LLMInferenceService) on OpenShift.
 
 **Triggers:** `/llm-d`, `/llm-d-deploy`, `/kserve`
 
@@ -17,7 +17,7 @@ Expert guidance on deploying LLM-D (KServe LLMInferenceService) on OpenShift AI.
 - EndpointPicker and scheduler configuration
 
 ### 2. Performance Diagnosis (`/llm-perf`)
-Diagnose and troubleshoot LLM inference performance issues with vLLM deployments.
+Diagnose and troubleshoot llm-d inference performance issues with vLLM deployments.
 
 **Triggers:** `/llm-perf`, `/vllm-diagnose`, `/inference-perf`
 

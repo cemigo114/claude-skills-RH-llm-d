@@ -110,5 +110,4 @@ Apache-2.0
 
 ## Authors
 
-- NA AI Services Team
-- PSAP Team (Performance, Scale & Architecture Platform)
+- Red Hat team

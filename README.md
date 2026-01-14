@@ -28,7 +28,7 @@ Diagnose and troubleshoot llm-d inference performance issues with vLLM deploymen
 - Benchmarking guidance
 
 ### 3. RoCE Networking Guide (`/roce`)
-Configure RoCE (RDMA over Converged Ethernet) on OpenShift for high-performance LLM deployments.
+Configure RoCE on OpenShift for high-performance fabric deployments.
 
 **Triggers:** `/roce`, `/rdma`, `/llm-d-network`
 
